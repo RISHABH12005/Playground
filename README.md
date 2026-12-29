@@ -1,20 +1,30 @@
-# Playground
+# Echoes of Aether
 
-A collection of browser games created using Google Playground, organized into individual project folders.
+**Shift time. Restore light.**
 
-## Games
+Echoes of Aether is a cinematic 2.5D action-adventure puzzle-platformer created with Google Playground. Switch between the present and ancient past, explore five fractured realms, solve environmental puzzles, defeat guardians and restore the world's light.
 
-| Game | Genre | Source | Play online |
-| --- | --- | --- | --- |
-| Echoes of Aether | Cinematic action-adventure, puzzle-platformer | [Project files](Echoes%20of%20Aether/) | [Play Echoes of Aether](https://playground.google/game/6529125470691766868) |
+[**Play Echoes of Aether**](https://playground.google/game/6529125470691766868) | [**Game source**](Echoes%20of%20Aether/) | [**Game documentation**](Echoes%20of%20Aether/README.md)
 
-Each project contains its exported source, assets, and game-specific documentation.
+## Gameplay
 
-## About
+- Switch timelines to reveal different platforms and puzzle solutions.
+- Explore five realms, collect relics and battle unique guardians.
+- Use jumping, dashing, striking and Aether Pulse to overcome obstacles.
+- Earn medals, discover lore and replay completed realms.
 
-These experiments explore interactive game design, React and TypeScript, browser rendering, environmental puzzles and responsive controls.
+## Controls
 
-- [Google Playground](https://playground.google/explore)
-- [Echoes of Aether documentation](Echoes%20of%20Aether/README.md)
+| Move | Jump | Strike | Echo Shift | Dash | Aether Pulse | Interact |
+| --- | --- | --- | --- | --- | --- | --- |
+| A / D | Space | J | E | K | L | F |
 
-The existing [LICENSE](LICENSE) is retained. Respect any applicable platform or third-party asset terms.
+## Technology
+
+React, TypeScript, HTML5 Canvas, sprite-based animation and Google Playground.
+
+The project folder contains the full exported game source, graphics, audio, configuration and regression tests. See the [game README](Echoes%20of%20Aether/README.md) for the complete file structure, campaign, controls and verification details.
+
+## License
+
+See the existing [LICENSE](LICENSE) and applicable platform or asset terms.
